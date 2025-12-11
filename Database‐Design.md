@@ -29,4 +29,4 @@
 4. **Индексы**: добавлены для часто используемых полей
 
 ## ER-диаграмма
-![ER Diagram](https://github.com/gegeugeg/test-trainer-srs/blob/main/docs/database/er_diagram.png)
+![ER Diagram](https://github.com/gegeugeg/test-trainer-srs/blob/main/docs/behavior/sequence/new_pic.png)
